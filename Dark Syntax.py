@@ -201,9 +201,12 @@ st.markdown("""
 # ==============================================================================
 # 6. INITIALISATION DE L'IA GROQ
 # ==============================================================================
-if "GROQ_API_KEY" in st.secrets: 
-    client = Groq(api_key=st.secrets["GROQ_API_KEY"])
-else: 
+# Remplace "VOTRE_CLE_API_GROQ" par ta clé réelle (ex: "gsk_...")
+GROQ_API_KEY = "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"
+
+if GROQ_API_KEY and GROQ_API_KEY != "VOTRE_CLE_API_GROQ":
+    client = Groq(api_key=GROQ_API_KEY)
+else:
     client = None
 
 ACTIVE_MODEL = "llama-3.1-8b-instant"
